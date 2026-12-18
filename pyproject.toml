@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocpp-simulator"
+version = "0.1.0"
+description = "Simulador de carregador de veículo elétrico OCPP 1.6J para testar CSMS"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Rualyson Cavalcante", email = "rualyson@gmail.com" }]
+keywords = ["ocpp", "ev", "ev-charging", "csms", "simulator", "electric-vehicle"]
+dependencies = ["websockets>=13"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+ocpp-sim = "ocpp_sim.cli:main"
+ocpp-sim-csms = "ocpp_sim.cli:csms_main"
+
+[project.urls]
+Repository = "https://github.com/rualyson/ocpp-simulator"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
