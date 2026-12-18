@@ -11,7 +11,7 @@ license = "MIT"
 requires-python = ">=3.10"
 authors = [{ name = "Rualyson Cavalcante", email = "rualyson@gmail.com" }]
 keywords = ["ocpp", "ev", "ev-charging", "csms", "simulator", "electric-vehicle"]
-dependencies = ["websockets>=13"]
+dependencies = ["websockets>=14"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-asyncio>=0.23"]
